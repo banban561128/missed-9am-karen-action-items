@@ -1,25 +1,32 @@
 # Karen Assigned Me Anyway
 
-[![Competition](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
-[![Rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/banban561128/missed-9am-karen-action-items/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
-[![Reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/banban561128/missed-9am-karen-action-items/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![bounty](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![rank](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/banban561128/missed-9am-karen-action-items/rank.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
+[![reward](https://make.fun/badge/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09/banban561128/missed-9am-karen-action-items/reward.svg)](https://make.fun/bounty/u-hamsyh-missed-the-9-am-call-best-one-line-excuse-57aefe09)
 
-Entry for the make.fun competition **Missed the 9 AM Call? Best One-Line Excuse Wins**.
+Entry for **Missed the 9 AM Call? Best One-Line Excuse Wins**:
 
 > Sorry — I attended the 9 AM in my sleep, took notes, and Karen still assigned me 3 action items.
 
-Character count: 96 / 120
+96 of 120 characters.
 
-## Why it works
+## Why this excuse works
 
-- **"attended the 9 AM in my sleep, took notes"**: the excuse does not deny the meeting — it claims impossible over-attendance. Dreaming the call and still taking notes is more diligent than most people are awake, so the apology flips into a quiet brag.
-- **Karen**: a named coworker makes it a scene, not a generic excuse. One name implies a whole recurring workplace dynamic the reader fills in instantly.
-- **3 action items**: the number carries the punchline: even unconscious, the speaker could not escape assignments. The joke lands last — the cost of missing the call turns out to be identical to attending it.
+Most excuses plead an alarm failure and stop there. This one
+concedes nothing: the narrator showed up, just horizontally, and
+even produced notes. Karen then converts that impossible attendance
+into three concrete tasks, so the apology quietly becomes a
+complaint. Anyone who has watched a colleague distribute follow-ups
+before coffee will recognize her instantly, and the tiny exact
+number sells the fiction better than a vague pile of work would.
 
-## Run
+## Running it
 
-```sh
+```bash
 python3 main.py
 ```
 
-This validates the entry (single line, 1–120 characters, no leading/trailing whitespace, no double spaces), writes it to `/output/entry.txt`, and prints it with its character count.
+The script sanity-checks the sentence (single line, no stray
+whitespace, within the 120-character cap), writes it to
+`/output/entry.txt`, and echoes it with its character count.
+A nonzero exit code means validation failed and nothing was written.
